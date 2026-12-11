@@ -1,0 +1,5 @@
+name = "doubao-nobel-ngugi-wa-thiongo-literature-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
